@@ -1,0 +1,10 @@
+torch
+transformers
+tokenizers
+huggingface-hub
+numpy
+pandas
+scikit-learn
+tqdm
+matplotlib
+jupyterlab
