@@ -1,0 +1,10 @@
+weights/
+*.pt
+*.pth
+*.safetensors
+*.bin
+ruroberta-e2e-*/
+data/
+*.csv
+.ipynb_checkpoints/
+.DS_Store
